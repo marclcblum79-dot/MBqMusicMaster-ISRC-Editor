@@ -1,0 +1,17 @@
+/build/
+/dist/
+/src/api_gen.h
+/src/iat.s
+/src/payload.h
+/src/MBqMusicMaster.ico
+__pycache__/
+*.pyc
+*.o
+*.elf
+*.exe
+*.dll
+*.pfx
+*.p12
+*.key
+.env
+.env.*
