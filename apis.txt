@@ -1,0 +1,81 @@
+KERNEL32.dll|HANDLE|GetModuleHandleW|const wchar_t*
+KERNEL32.dll|void|ExitProcess|DWORD
+KERNEL32.dll|HANDLE|CreateFileW|const wchar_t*,DWORD,DWORD,void*,DWORD,DWORD,HANDLE
+KERNEL32.dll|BOOL|CloseHandle|HANDLE
+KERNEL32.dll|BOOL|GetFileSizeEx|HANDLE,int64_t*
+KERNEL32.dll|BOOL|SetFilePointerEx|HANDLE,int64_t,int64_t*,DWORD
+KERNEL32.dll|BOOL|ReadFile|HANDLE,void*,DWORD,DWORD*,void*
+KERNEL32.dll|BOOL|WriteFile|HANDLE,const void*,DWORD,DWORD*,void*
+KERNEL32.dll|BOOL|FlushFileBuffers|HANDLE
+KERNEL32.dll|BOOL|DeleteFileW|const wchar_t*
+KERNEL32.dll|BOOL|MoveFileExW|const wchar_t*,const wchar_t*,DWORD
+KERNEL32.dll|UINT|GetTempFileNameW|const wchar_t*,const wchar_t*,UINT,wchar_t*
+KERNEL32.dll|DWORD|GetFullPathNameW|const wchar_t*,DWORD,wchar_t*,wchar_t**
+KERNEL32.dll|DWORD|GetEnvironmentVariableW|const wchar_t*,wchar_t*,DWORD
+KERNEL32.dll|BOOL|CreateDirectoryW|const wchar_t*,void*
+KERNEL32.dll|BOOL|RemoveDirectoryW|const wchar_t*
+KERNEL32.dll|DWORD|GetFileAttributesW|const wchar_t*
+KERNEL32.dll|DWORD|GetModuleFileNameW|HANDLE,wchar_t*,DWORD
+KERNEL32.dll|BOOL|CopyFileW|const wchar_t*,const wchar_t*,BOOL
+KERNEL32.dll|wchar_t*|GetCommandLineW|void
+KERNEL32.dll|DWORD|GetLastError|void
+KERNEL32.dll|BOOL|SetCurrentDirectoryW|const wchar_t*
+KERNEL32.dll|void|Sleep|DWORD
+USER32.dll|ATOM|RegisterClassExW|const WNDCLASSEXW*
+USER32.dll|HWND|CreateWindowExW|DWORD,const wchar_t*,const wchar_t*,DWORD,int,int,int,int,HWND,HANDLE,HANDLE,void*
+USER32.dll|BOOL|ShowWindow|HWND,int
+USER32.dll|BOOL|UpdateWindow|HWND
+USER32.dll|BOOL|GetMessageW|MSG*,HWND,UINT,UINT
+USER32.dll|BOOL|TranslateMessage|const MSG*
+USER32.dll|LRESULT|DispatchMessageW|const MSG*
+USER32.dll|LRESULT|DefWindowProcW|HWND,UINT,WPARAM,LPARAM
+USER32.dll|void|PostQuitMessage|int
+USER32.dll|BOOL|DestroyWindow|HWND
+USER32.dll|BOOL|SetWindowTextW|HWND,const wchar_t*
+USER32.dll|int|GetWindowTextW|HWND,wchar_t*,int
+USER32.dll|BOOL|EnableWindow|HWND,BOOL
+USER32.dll|LRESULT|SendMessageW|HWND,UINT,WPARAM,LPARAM
+USER32.dll|HANDLE|LoadCursorW|HANDLE,const wchar_t*
+USER32.dll|HANDLE|LoadIconW|HANDLE,const wchar_t*
+USER32.dll|HDC|BeginPaint|HWND,PAINTSTRUCT*
+USER32.dll|BOOL|EndPaint|HWND,const PAINTSTRUCT*
+USER32.dll|int|FillRect|HDC,const RECT*,HANDLE
+USER32.dll|BOOL|InvalidateRect|HWND,const RECT*,BOOL
+USER32.dll|int|MessageBoxW|HWND,const wchar_t*,const wchar_t*,UINT
+USER32.dll|BOOL|AdjustWindowRectEx|RECT*,DWORD,BOOL,DWORD
+USER32.dll|int|DrawTextW|HDC,const wchar_t*,int,RECT*,UINT
+USER32.dll|BOOL|DrawIconEx|HDC,int,int,HANDLE,int,int,UINT,HANDLE,UINT
+USER32.dll|BOOL|GetClientRect|HWND,RECT*
+USER32.dll|BOOL|IsDialogMessageW|HWND,MSG*
+USER32.dll|HWND|SetFocus|HWND
+USER32.dll|BOOL|SetWindowPos|HWND,HWND,int,int,int,int,UINT
+USER32.dll|int|GetSystemMetrics|int
+GDI32.dll|HANDLE|CreateSolidBrush|DWORD
+GDI32.dll|HANDLE|CreateFontW|int,int,int,int,int,DWORD,DWORD,DWORD,DWORD,DWORD,DWORD,DWORD,DWORD,const wchar_t*
+GDI32.dll|HANDLE|SelectObject|HDC,HANDLE
+GDI32.dll|DWORD|SetTextColor|HDC,DWORD
+GDI32.dll|DWORD|SetBkColor|HDC,DWORD
+GDI32.dll|int|SetBkMode|HDC,int
+GDI32.dll|BOOL|DeleteObject|HANDLE
+COMDLG32.dll|BOOL|GetOpenFileNameW|OPENFILENAMEW*
+COMDLG32.dll|BOOL|GetSaveFileNameW|OPENFILENAMEW*
+SHELL32.dll|BOOL|DragQueryFileW|HANDLE,UINT,wchar_t*,UINT
+SHELL32.dll|void|DragFinish|HANDLE
+SHELL32.dll|void|DragAcceptFiles|HWND,BOOL
+SHELL32.dll|HANDLE|ShellExecuteW|HWND,const wchar_t*,const wchar_t*,const wchar_t*,const wchar_t*,int
+ADVAPI32.dll|int32_t|RegCreateKeyExW|HANDLE,const wchar_t*,DWORD,wchar_t*,DWORD,DWORD,void*,HANDLE*,DWORD*
+ADVAPI32.dll|int32_t|RegSetValueExW|HANDLE,const wchar_t*,DWORD,DWORD,const BYTE*,DWORD
+ADVAPI32.dll|int32_t|RegCloseKey|HANDLE
+ADVAPI32.dll|int32_t|RegDeleteKeyW|HANDLE,const wchar_t*
+OLE32.dll|int32_t|CoInitializeEx|void*,DWORD
+OLE32.dll|void|CoUninitialize|void
+OLE32.dll|int32_t|CoCreateInstance|const GUID*,void*,DWORD,const GUID*,void**
+SHELL32.dll|int32_t|SHGetFolderPathW|HWND,int,HANDLE,DWORD,wchar_t*
+KERNEL32.dll|DWORD|GetTempPathW|DWORD,wchar_t*
+GDI32.dll|HANDLE|CreatePen|int,int,DWORD
+GDI32.dll|BOOL|RoundRect|HDC,int,int,int,int,int,int
+GDI32.dll|BOOL|Ellipse|HDC,int,int,int,int
+USER32.dll|BOOL|DrawFocusRect|HDC,const RECT*
+USER32.dll|HWND|GetFocus|void
+USER32.dll|BOOL|IsWindowEnabled|HWND
+USER32.dll|int|GetWindowTextLengthW|HWND
